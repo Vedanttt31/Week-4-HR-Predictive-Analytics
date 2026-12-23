@@ -1,0 +1,45 @@
+Feature,Importance
+TotalWorkingYears,0.21241730780231333
+OverTime_Yes,0.16978328606403612
+Age,0.10830086001744108
+StockOptionLevel,0.10281064642467028
+NumCompaniesWorked,0.09355582394829348
+MonthlyIncome,0.06340803596200613
+Department_Sales,0.03192098511482226
+DailyRate,0.03170371639632456
+WorkLifeBalance,0.031129418510156378
+DistanceFromHome,0.02534982093926361
+YearsSinceLastPromotion,0.024347269217622532
+JobRole_Sales Representative,0.023150560562740934
+EnvironmentSatisfaction,0.019653446771277883
+PercentSalaryHike,0.017858407647089923
+JobLevel,0.017538309565963986
+JobRole_Research Scientist,0.014888945622860068
+TrainingTimesLastYear,0.008049106634521075
+MonthlyRate,0.004134052798596401
+HourlyRate,0.0
+Education,0.0
+JobSatisfaction,0.0
+JobInvolvement,0.0
+YearsAtCompany,0.0
+YearsInCurrentRole,0.0
+BusinessTravel_Travel_Frequently,0.0
+RelationshipSatisfaction,0.0
+YearsWithCurrManager,0.0
+PerformanceRating,0.0
+EducationField_Life Sciences,0.0
+Department_Research & Development,0.0
+BusinessTravel_Travel_Rarely,0.0
+EducationField_Marketing,0.0
+Gender_Male,0.0
+EducationField_Medical,0.0
+EducationField_Other,0.0
+EducationField_Technical Degree,0.0
+JobRole_Manager,0.0
+JobRole_Laboratory Technician,0.0
+JobRole_Human Resources,0.0
+JobRole_Manufacturing Director,0.0
+JobRole_Sales Executive,0.0
+JobRole_Research Director,0.0
+MaritalStatus_Married,0.0
+MaritalStatus_Single,0.0
